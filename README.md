@@ -1,6 +1,6 @@
 # RepBuzz Privacy
 
-Repositorio estático de la política de privacidad pública de **RepBuzz**.
+Repositorio estático de la política de privacidad pública de **RepBuzz** para iOS y Android.
 
 ## Contenido
 
@@ -56,6 +56,6 @@ URL esperada (ejemplo):
 Cuando cambies el texto legal:
 
 1. Actualiza `index.html`.
-2. Cambia la **Effective Date**.
+2. Actualiza la fecha **Last updated**.
 3. Revisa enlaces canónicos y metadatos sociales.
 4. Publica los cambios.
